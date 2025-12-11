@@ -1,0 +1,6 @@
+com\language_practice_server\server_demo\api_gateway\dto\ErrorResponse.class
+com\language_practice_server\server_demo\api_gateway\filter\JwtAuthenticationWebFilter.class
+com\language_practice_server\server_demo\api_gateway\handler\GlobalErrorHandler.class
+com\language_practice_server\server_demo\api_gateway\ApiGatewayApplication.class
+com\language_practice_server\server_demo\api_gateway\config\WebSecurityConfig.class
+com\language_practice_server\server_demo\api_gateway\config\RouteConfig.class
